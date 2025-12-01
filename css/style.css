@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Rethink+Sans:ital,wght@0,400..800;1,400..800&display=swap');
+
+:root{
+    --primary: #412A92;
+    --secondary: #ABA2EE;
+    --light: #E7E4FF;
+    --bs-primary-rgb: 65, 42, 146;
+    --bs-seconday-rgb: 171, 162, 238;
+    --bs-light-rgb: 31, 228, 255;
+}
+
+.navbar{
+    background-color: var(--light);
+    color: var(--primary);
+  }
+
+  .navbar-nav{
+    color: var(--primary);
+  }
+
+  body {
+    font-family: "Rethink Sans", sans-serif;
+  }
+  
+  h1, h2, h3 {
+    font-family: "Rethink Sans", serif;
+  }
+
+  .display-1{
+    font-weight: 800;
+    color: white;
+  }
+
+  #hero{
+    background-image: url(../images/kid-stars.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 80vh;
+  }
+
+  
+  .events-left {
+    background-color: var(--secondary); 
+    position: relative;
+    min-height: 100vh; 
+    color: white;
+  }
+  
+  
+  .events-image {
+    background-image: url(../images/biodome.jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+  }
+  
+
+  .planetarium-left {
+    background-color: var(--secondary); 
+    position: relative;
+    min-height: 100vh; 
+    color: white;
+  }
+  
+  
+  .planetarium-image {
+    background-image: url(../images/planetarium.jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+  }
+  
+  #teachers{
+    background-color: var(--secondary);
+    color: white;
+    
+  }
+
+  #teachers .btn{
+    background-color: var(--primary);
+  }
