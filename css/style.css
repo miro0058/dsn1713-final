@@ -17,73 +17,84 @@
 
 .navbar{
     background-color: var(--light);
-    color: var(--primary);
-  }
-
-  .navbar-nav{
-    color: var(--primary);
-  }
-
-  body {
-    font-family: "Rethink Sans", sans-serif;
-  }
-  
-  h1, h2, h3 {
-    font-family: "Rethink Sans", serif;
-  }
-
-  .display-1{
-    font-weight: 800;
-    color: white;
-  }
-
-  #hero{
-    background-image: url(../images/kid-stars.jpg);
-    background-position: center center;
-    background-size: cover;
-    background-repeat: no-repeat;
-    height: 80vh;
-  }
-
-  .card-body{
-    background-color: var(--secondary);
     
   }
 
- 
+.nav-link{
+  color: var(--primary);
+}
 
+.navbar-toggler{
+  color: #412A92;
+}
 
+body {
+  font-family: "Rethink Sans", sans-serif;
+}
+  
+h1, h2, h3 {
+  font-family: "Rethink Sans", serif;
+  color: var(--primary);
+}
 
-  .events-left {
+.display-1{
+ font-weight: 800;
+color: white;
+}
+
+.display-6{
+ font-weight: 600;
+}
+
+.display-2{
+  font-weight: 600;
+}
+
+#hero{
+  background-image: url(../images/kid-stars.jpg);
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 80vh;
+}
+
+.card-body{
+  background-color: var(--secondary);
+}
+
+.events-left {
+  background-color: var(--secondary); 
+  position: relative;
+  min-height: 100vh; 
+  color: white;
+}
+  
+  
+.events-image {
+  background-image: url(../images/biodome.jpg);
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+.seasonal-events{
+  background-color: var(--light);
+ }
+
+.planetarium-left {
     background-color: var(--secondary); 
     position: relative;
     min-height: 100vh; 
     color: white;
-  }
+}
   
   
-  .events-image {
-    background-image: url(../images/biodome.jpg);
-    background-size: cover;
-    background-position: center;
-    min-height: 100vh;
-  }
-  
-
-  .planetarium-left {
-    background-color: var(--secondary); 
-    position: relative;
-    min-height: 100vh; 
-    color: white;
-  }
-  
-  
-  .planetarium-image {
+.planetarium-image {
     background-image: url(../images/planetarium.jpg);
     background-size: cover;
     background-position: center;
     min-height: 100vh;
-  }
+}
 
   .accordion-button{
     background-color: var(--secondary);

@@ -7,6 +7,9 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="stylesheet"
+   href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+ />
   </head>
 
   <body>
@@ -29,15 +32,23 @@
               <li class="nav-item">
                 <a class="nav-link" href="events.html">Events</a>
               </li>
-              <li class="nav-item">
-                <a class="nav-link" href="planetarium.html">Explore Our Spaces</a>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Explore Our Spaces
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="planetarium.html">Planétarium</a></li>
+                  <li><a class="dropdown-item" href="#">Biosphere</a></li>
+                  <li><a class="dropdown-item" href="#">Botanic Gardens</a></li>
+                  <li><a class="dropdown-item" href="#">Biodome</a></li>
+                </ul>
               </li>
-                  <span class="navbar-item">
-                    <button type="button" class="btn btn-secondary">Log in</button>
-                  </span>
               <li class="nav-item">
-                <a class="nav-link" href="planetarium.html">EN/FR</a>
-              </li>
+                <a class="nav-link" href="#">EN/FR</a>
+              </li> 
+              <span class="navbar-item">
+                  <button type="button" class="btn btn-secondary">Log in</button>
+              </span>
             </ul>
           </div>
         </div>
@@ -52,9 +63,9 @@
   
        
         <div class="col-md-6 d-flex align-items-center events-left">
-          <div class="px-4">
-            <h1 class="fw-bold display-1">Events</h1>
-            <p class="lead fw-semibold">Join Us for Exciting Events All Year Long</p>
+          <div class="px-5">
+            <h1 class="display-1 animate__animated animate__backInLeft">Events</h1>
+            <h2 class="lead fw-semibold text-white">Join Us for Exciting Events All Year Long</h2>
           </div>
         </div>
   
@@ -66,19 +77,9 @@
   </section>
 
 <section class="container-fluid pt-5">
+  <h2 class="display-6">Upcoming Events</h2>
   <div class="accordion" id="accordionExample">
-    <div class="accordion-item">
-      <h2 class="accordion-header">
-        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-          Calendar
-        </button>
-      </h2>
-      <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
-        <div class="accordion-body">
-          <strong>This is the first item’s accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
-        </div>
-      </div>
-    </div>
+  <div class="accordion" id="accordionExample">
     <div class="accordion-item">
       <h2 class="accordion-header">
         <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
@@ -87,7 +88,8 @@
       </h2>
       <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
         <div class="accordion-body">
-          <strong>Arts at the Botanical Garden</strong> Come explore a variety of beautiful songs and melodies provided by songwriters on a stage nestled in the heart of the Botanical Garden. In an amalgam of musical styles and sound colours, each artist will bring their personal and intimate touch.
+          <h3>Arts at the Botanical Garden</h3> 
+          <p>Come explore a variety of beautiful songs and melodies provided by songwriters on a stage nestled in the heart of the Botanical Garden. In an amalgam of musical styles and sound colours, each artist will bring their personal and intimate touch.
         </div>
       </div>
     </div>
@@ -99,7 +101,7 @@
       </h2>
       <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
         <div class="accordion-body">
-          <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+          <img src="images/planetarium-map.jpg" class="img-fluid" alt="">
         </div>
       </div>
     </div>
@@ -111,7 +113,36 @@
       </h2>
       <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
         <div class="accordion-body">
-          <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+          <table class="table table-striped">
+            <thead>
+              <tr>
+                <th scope="col">Artist Name</th>
+                <th scope="col">Date</th>
+                <th scope="col">Time</th>
+                
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Damien Robitaille</th>
+                <td>July 6, 2025</td>
+                <td>2:00 PM</td>
+                
+              </tr>
+              <tr>
+                <th scope="row">Jacques Michel</th>
+                <td>July 13, 2025</td>
+                <td>2:00 PM</td>
+                
+              </tr>
+              <tr>
+                <th scope="row">Martha Wainwright</th>
+                <td>July 20, 2025</td>
+                <td>2:00 PM</td>
+               
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </div>
@@ -120,14 +151,14 @@
 
 
 
-<section id="cards" class="py-5">
-  <div class="container-fluid">
-    <h2 class="mb-4">Seasonal Event</h2>
+<section id="cards" class="my-5">
+  <div class="seasonal-events container-fluid py-5">
+    <h2 class="mb-4 display-6">Seasonal Event</h2>
 
     <div class="row gy-4">
 
       <div class="col-sm-6 col-lg-4">
-        <div class="card text-bg-secondary border border-0">
+        <div class="card text-bg-secondary border border-0 h-100">
           <img class="rounded-top" src="images/arts-botanic-gardens.jpg" class="card-img-top" alt="...">
           <div class="card-body rounded-bottom">
             <h3 class="card-title">Arts at the Botanical Garden</h3>
@@ -138,10 +169,10 @@
       </div>
 
       <div class="col-sm-6 col-lg-4">
-        <div class="card text-bg-secondary border border-0">
-          <img class="rounded-top" src="images/garden-light.jpg" class="card-img-top" alt="...">
+        <div class="card text-bg-secondary border border-0 h-100">
+          <img class="rounded-top garden-light" src="images/garden-light.jpg" class="card-img-top" alt="...">
           <div class="card-body rounded-bottom">
-            <h3 class="card-title">Card title</h3>
+            <h3 class="card-title">The Garden of Light</h3>
             <p class="card-text">As part of its signature fall event, we invite you to walk the paths of the Botanical Garden’s three illuminated cultural gardens. Don’t miss the Chinese Garden’s latest feature showcasing one of China’s greatest legends, the butterfly lovers.</p>
             <a href="#" class="btn btn-light">Learn More</a>
           </div>
@@ -149,7 +180,7 @@
       </div>
       
       <div class="col-sm-6 col-lg-4">
-        <div class="card text-bg-secondary border border-0">
+        <div class="card text-bg-secondary border border-0 h-100">
           <img class="rounded-top" src="images/halloween-event.jpg" class="card-img-top" alt="...">
           <div class="card-body rounded-bottom">
             <h3 class="card-title">Halloween at 

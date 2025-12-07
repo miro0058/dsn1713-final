@@ -7,6 +7,9 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="stylesheet"
+   href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+ />
   </head>
 
 
@@ -31,15 +34,23 @@
               <li class="nav-item">
                 <a class="nav-link" href="events.html">Events</a>
               </li>
-              <li class="nav-item">
-                <a class="nav-link" href="planetarium.html">Explore Our Spaces</a>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Explore Our Spaces
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="planetarium.html">Planétarium</a></li>
+                  <li><a class="dropdown-item" href="#">Biosphere</a></li>
+                  <li><a class="dropdown-item" href="#">Botanic Gardens</a></li>
+                  <li><a class="dropdown-item" href="#">Biodome</a></li>
+                </ul>
               </li>
-                  <span class="navbar-item">
-                    <button type="button" class="btn btn-secondary">Log in</button>
-                  </span>
-              <li class="nav-item">
-                <a class="nav-link" href="planetarium.html">EN/FR</a>
-              </li>
+                 <li class="nav-item">
+                <a class="nav-link" href="#">EN/FR</a>
+              </li> 
+              <span class="navbar-item">
+                  <button type="button" class="btn btn-secondary">Log in</button>
+              </span>
             </ul>
           </div>
         </div>
@@ -55,8 +66,8 @@
        
         <div class="col-md-6 d-flex align-items-center planetarium-left">
           <div class="px-5">
-            <h1 class="fw-bold display-4">Planetarium</h1>
-            <p class="lead fw-semibold">Explore the Universe, One Star at a Time</p>
+            <h1 class="display-1 animate__animated animate__backInLeft">Planétarium</h1>
+            <h2 class="lead fw-semibold text-white">Explore the Universe, One Star at a Time</h2>
           </div>
         </div>
         <div class="col-md-6 planetarium-image"></div>
@@ -74,8 +85,7 @@
       </h2>
       <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
         <div class="accordion-body">
-          <p>Summer and winter alike, the Montréal Biodôme is the perfect family outing! With five ecosystems of the Americas under one roof, the Biodôme is like a walk in nature. A place of wonder, learning and environmental commitment for young and old alike, it's one of Montréal’s must-see tourist attractions.. 
-            The Biodôme’s name means “house of life” and it has ecosystems where animals and plants can be observed. The Biodôme is home to over 2,500 animals representing about 150 different species and some 800 plant species. It is one of the few places in the world to reproduce so faithfully the complexity of the natural environment.</p>
+          <p>The Planétarium’s mission, like that of the other Espace pour la vie museums, is to bring people closer to nature. Planétarium – Espace pour la vie forms Canada’s largest natural science museum complex. A true pioneer in the field, the Planétarium redefines the very essence of planetariums through its original and innovative approach to astronomy. For over 45 years the Montréal Planetarium has shared its passion for the sky and stars with visitors young and old.</p>
         </div>
       </div>
     </div>
@@ -138,12 +148,12 @@
 
 
 
-<section id="teachers">
+<section id="teachers" class="mb-5">
   <div class="container-fluid">
     <div class="row">
       <div class="col-lg-6 align-self-center">
-        <div class="p-5">
-        <h2 class="display-2 mb-4">Teachers</h2>
+        <div class="py-5">
+        <h2 class="display-2 mb-4 text-white">Teachers</h2>
           <p>Check our our selection of upcoming events! Read about them, see when they are taking place, and see where they are taking place. We always have something going on, so check to see what’s going on right now!</p>
           <a href="#" class="btn btn-primary">Learn More</a>
         </div>

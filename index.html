@@ -7,6 +7,9 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="stylesheet"
+   href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+ />
   </head>
 
 
@@ -33,15 +36,23 @@
                     <li class="nav-item">
                       <a class="nav-link" href="events.html">Events</a>
                     </li>
-                    <li class="nav-item">
-                      <a class="nav-link" href="planetarium.html">Explore Our Spaces</a>
+                    <li class="nav-item dropdown">
+                      <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Explore Our Spaces
+                      </a>
+                      <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="planetarium.html">Planétarium</a></li>
+                        <li><a class="dropdown-item" href="#">Biosphere</a></li>
+                        <li><a class="dropdown-item" href="#">Botanic Gardens</a></li>
+                        <li><a class="dropdown-item" href="#">Biodome</a></li>
+                      </ul>
+                    </li>
+                     <li class="nav-item">
+                      <a class="nav-link" href="#">EN/FR</a>
                     </li>
                         <span class="navbar-item">
                           <button type="button" class="btn btn-secondary">Log in</button>
                         </span>
-                    <li class="nav-item">
-                      <a class="nav-link" href="planetarium.html">EN/FR</a>
-                    </li>
                   </ul>
                 </div>
               </div>
@@ -55,7 +66,8 @@
         <div class="container-fluid"> 
           <div class="d-flex justify-content-start pt-5">
             <div>
-              <h1 class="display-1">Explore Our Spaces</h1>
+              <h1 class="display-1 animate__animated animate__backInLeft">Explore Our Spaces</h1>
+              <h2 class="text-white">Your Next Adventure Starts Here</h2>
               <button class="btn btn-secondary" type="button">Tickets</button>
             </div>
           </div>
@@ -67,14 +79,13 @@
       <section id="home-cards" class="py-5">
         <div class="container-fluid">
           <div class="row gy-4"> 
-
           <div class="col-sm-6 col-lg-6"> 
             <div class="card text-bg-secondary border border-0">
             <img class="rounded-top" src="images/planetarium.jpg" alt="">
               <div class="card-body rounded-bottom"> 
-                <h3 class="card-title text-center">Planetarium</h3>
+                <h3 class="card-title">Planétarium</h3>
                 <p>The Planétarium’s mission, like that of the other Espace pour la vie museums, is to bring people closer to nature. Planétarium – Espace pour la vie forms Canada’s largest natural science museum complex.</p>
-                <div class="d-flex justify-content-center">
+                <div>
                   <a href="planetarium.html" class="btn btn-light">Learn More</a>
                 </div>
               </div>
@@ -85,9 +96,9 @@
             <div class="card text-bg-secondary border border-0">
             <img class="rounded-top" src="images/homepage-biosphere.jpg" alt="">
               <div class="card-body rounded-bottom"> 
-                <h3 class="card-title text-center">Biosphere</h3>
-                <p>Nestled in Montreal’s Parc Jean-Drapeau, on the shores of the St. Lawrence River, the Biosphère is an inclusive institution showcasing a variety of approaches that offer a unique space for open innovation and engagement on pressing socio-environmental issues.</p>
-                <div class="d-flex justify-content-center">
+                <h3 class="card-title">Biosphere</h3>
+                <p>Nestled in Montréal’s Parc Jean-Drapeau, on the shores of the St. Lawrence River, the Biosphère is an inclusive institution showcasing a variety of approaches that offer a unique space for open innovation and engagement on pressing socio-environmental issues.</p>
+                <div>
                   <a href="#" class="btn btn-light">Learn More</a>
                 </div>
               </div>
@@ -99,9 +110,9 @@
             <div class="card text-bg-secondary border border-0">
             <img class="rounded-top" src="images/homepage-botanic-gardens.jpg" alt="">
               <div class="card-body rounded-bottom"> 
-                <h3 class="card-title text-center">Botanic Gardens</h3>
+                <h3 class="card-title">Botanic Gardens</h3>
                 <p>The Jardin botanique de Montréal, one of the city’s jewels, is recognized as one of the world’s greatest botanical gardens. It offers a colourful program of events, exhibitions and activities all year long.</p>
-                <div class="d-flex justify-content-center">
+                <div>
                   <a href="#" class="btn btn-light">Learn More</a>
                 </div>
               </div>
@@ -112,9 +123,9 @@
             <div class="card text-bg-secondary border border-0">
             <img class="rounded-top" src="images/homepage-biodome.jpg" alt="">
               <div class="card-body rounded-bottom"> 
-                <h3 class="card-title text-center">Biodome</h3>
+                <h3 class="card-title">Biodome</h3>
                 <p>Summer and winter alike, the Montréal Biodôme is the perfect family outing! With five ecosystems of the Americas under one roof, the Biodôme is like a walk in nature. A place of wonder, learning and environmental commitment. </p>
-                <div class="d-flex justify-content-center">
+                <div>
                   <a href="#" class="btn btn-light">Learn More</a>
                 </div>
               </div>
@@ -137,7 +148,7 @@
 <footer id="footer">
   <div class="container">
     <div class="row">
-      <div class="col-sm-6 col-lg-3">
+      <div class="col-sm-6 col-lg-3 pt-5">
         <a href="/">
           <img src="images/logo.png" alt="Logo">
         </a>
